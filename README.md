@@ -10,7 +10,7 @@ Valuation models of listed companies in Excel. One folder per company, with the 
 | Eli Lilly | $1,322 | 341 | **769** | 1,314 | [Excel](lilly/LLY_valuation.xlsx) · [PDF](lilly/LLY_model.pdf) · [Summary](lilly/LLY_one_pager.pdf) |
 | GE Vernova | $799 | 209 | **461** | 809 | [Excel](gevernova/GEV_valuation.xlsx) · [PDF](gevernova/GEV_model.pdf) · [Summary](gevernova/GEV_one_pager.pdf) |
 | Safran | €324 | 198 | **264** | 313 | [Excel](safran/SAF_valuation.xlsx) · [PDF](safran/SAF_model.pdf) · [Summary](safran/SAF_one_pager.pdf) |
-| Cameco | $67 | 19 | **35** | 50 | [Excel](cameco/CCJ_valuation.xlsx) · [PDF](cameco/CCJ_model.pdf) · [Summary](cameco/CCJ_one_pager.pdf) |
+| Cameco | $67 | 18 | **33** | 48 | [Excel](cameco/CCJ_valuation.xlsx) · [PDF](cameco/CCJ_model.pdf) · [Summary](cameco/CCJ_one_pager.pdf) |
 
 Values per share. Prices at 22 December 2026.
 
@@ -28,6 +28,6 @@ All models have linked financial statements, a CAPM discount rate, three cases, 
 
 ## Notes
 
-Inputs are in blue, with the source next to each one. In the ASML, Microsoft, JPMorgan and Eli Lilly models, the cells on an orange background are the ones I update after each set of results. Accounts come from company filings. Forecasts are my own.
+Inputs are in blue, with the source next to each one. In the ASML, Microsoft, JPMorgan, Eli Lilly and Cameco models, the cells on an orange background are the ones I update after each set of results. Accounts come from company filings. Forecasts are my own.
 
 José Sá Nunes. For learning purposes, not investment advice.
